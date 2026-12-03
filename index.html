@@ -406,6 +406,16 @@ footer b{display:block;font:italic 400 28px Fraunces,serif;color:var(--ouro-c);m
   .tab tr.res td{font-size:17px}
 }
 @media (prefers-reduced-motion:reduce){.faixa div,.brilho i{animation:none}}
+.blocos{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.blocos .largo,.blocos .inteiro{grid-column:1/-1}
+.copy{display:grid;grid-template-columns:110px 1fr;gap:10px 18px;margin-top:8px}
+.copy dt{font-weight:700;font-size:13.5px;color:var(--ouro-e);padding-top:2px}
+.copy dd{font-size:16px;color:#3a3833}
+.copy .tit{font:600 23px/1.2 Fraunces,serif;color:var(--preto)}
+.copy a,.comunica a{color:var(--ouro-e);text-decoration:underline}
+.largo .copy{grid-template-columns:minmax(0,260px) 1fr}
+@media (max-width:900px){.blocos{grid-template-columns:1fr}}
+@media (max-width:600px){.copy,.largo .copy{grid-template-columns:1fr;gap:2px}.copy dd{margin-bottom:12px}}
 </style>
 </head>
 <body>
@@ -415,7 +425,7 @@ footer b{display:block;font:italic 400 28px Fraunces,serif;color:var(--ouro-c);m
     <img src="img/logo-branco.svg" alt="Øliver's">
     <a href="#campanha">Campanha</a>
     <a href="#preview" class="dest">Como o cliente vai ver</a>
-    <a href="#estrutura">Estrutura da LP</a>
+    <a href="#estrutura">Briefing da LP</a>
     <a href="#pedido">O pedido</a>
   </div>
 </nav>
@@ -428,7 +438,7 @@ footer b{display:block;font:italic 400 28px Fraunces,serif;color:var(--ouro-c);m
   <div class="wrap">
     <img class="logo" src="img/logo-branco.svg" alt="Øliver's Pizza">
     <div class="kick"><span>Campanha de Réveillon</span><span>Øliver's Pizza</span><span>Fim de ano 2026</span></div>
-    <h1>Welcome 2027<em>by Øliver's Pizza</em></h1>
+    <h1>Welcome 2027<em>by Øliver's</em></h1>
     <div class="chamada">
       <p>A campanha de fim de ano da Øliver's leva o público para uma <b>noite de Réveillon com reserva antecipada</b>, na loja de Araruama. Aqui estão o resumo da campanha e a referência da <b>LP</b> que vai receber o tráfego.</p>
     </div>
@@ -492,7 +502,7 @@ footer b{display:block;font:italic 400 28px Fraunces,serif;color:var(--ouro-c);m
           <div class="topo">
             <img src="img/logo-branco.svg" alt="Øliver's">
             <small>Araruama · 31/12 · 21h às 2h</small>
-            <h4>Welcome 2027<em>by Øliver's Pizza</em></h4>
+            <h4>Welcome 2027<em>by Øliver's</em></h4>
             <p><b>Uma experiência completa pra sua virada.</b> Você chega, senta e aproveita a noite.</p>
           </div>
           <div class="inc">
@@ -528,25 +538,111 @@ footer b{display:block;font:italic 400 28px Fraunces,serif;color:var(--ouro-c);m
 
 <section class="s-off" id="estrutura">
   <div class="wrap">
-    <div class="cab"><span class="n">03</span><span class="t">Estrutura da LP</span></div>
-    <h2>Os blocos, <em>em ordem</em></h2>
-    <ol class="passos">
-      <li><b>Abertura</b>Nome da noite, data, horário, cidade e o botão de reservar.</li>
-      <li><b>O que está na reserva</b>Comida e bebidas sem álcool, com o que é à parte bem claro.</li>
-      <li><b>Categorias</b>Varanda e básica lado a lado, com valor e botão em cada uma.</li>
-      <li><b>Programação</b>Chegada às 21h, rodadas de pizza, contagem à meia-noite e fim às 2h.</li>
-      <li><b>Fotos e vídeo</b>Imagens reais do salão, das pizzas e do Réveillon passado.</li>
-      <li><b>Dúvidas</b>Crianças, bebidas, pagamento, cancelamento e como chegar.</li>
-      <li><b>Chamada final</b>Lugares limitados e o botão de reservar mais uma vez.</li>
-      <li><b>Botão fixo no celular</b>“Reservar meu lugar” sempre visível durante a rolagem.</li>
-    </ol>
+    <div class="cab"><span class="n">03</span><span class="t">Briefing da LP</span></div>
+    <h2>Os blocos, <em>com o texto de cada um</em></h2>
+    <p class="lead">A narrativa vai do desejo à reserva: a pessoa <b>se imagina na noite</b>, entende <b>o que está na reserva</b>, escolhe <b>onde quer ficar</b>, tira as dúvidas e reserva. O que está entre colchetes ainda vai ser confirmado.</p>
+
+    <div class="blocos mt">
+      <div class="card">
+        <span class="tag">1 · Abertura</span>
+        <dl class="copy">
+          <dt>Título</dt><dd class="tit">Welcome 2027 by Øliver's</dd>
+          <dt>Apoio</dt><dd>Mais que Réveillon: uma experiência Øliver's pra você começar o ano do jeito certo.</dd>
+          <dt>Data e local</dt><dd>31/12, a partir das 21h, em Araruama</dd>
+          <dt>Botão</dt><dd><b>Reservar meu lugar</b></dd>
+          <dt>Visual</dt><dd>Vídeo curto do Réveillon passado ao fundo, com brindes e fogos, e a logo completa com a águia.</dd>
+        </dl>
+      </div>
+
+      <div class="card">
+        <span class="tag">2 · O que está na reserva</span>
+        <dl class="copy">
+          <dt>Título</dt><dd class="tit">Você chega, senta e aproveita a noite</dd>
+          <dt>Itens</dt><dd>Seleção dos sabores de pizza mais queridos da casa<br>Mesa de sushi<br>Água, suco e refrigerante<br>Pulseira pra ver os fogos na praia e voltar</dd>
+          <dt>Aviso</dt><dd>Bebidas alcoólicas e espumante são vendidos à parte.</dd>
+        </dl>
+      </div>
+
+      <div class="card">
+        <span class="tag">3 · Categorias</span>
+        <dl class="copy">
+          <dt>Título</dt><dd class="tit">Onde você quer virar o ano?</dd>
+          <dt>Varanda</dt><dd>Mesas perto da varanda, com vista privilegiada. [valor] por pessoa.<br>Botão: <b>Quero a varanda</b></dd>
+          <dt>Básica</dt><dd>A mesma noite completa, nas mesas do salão. [valor] por pessoa.<br>Botão: <b>Quero a básica</b></dd>
+        </dl>
+      </div>
+
+      <div class="card">
+        <span class="tag">4 · Programação</span>
+        <dl class="copy">
+          <dt>Título</dt><dd class="tit">A sua noite, do começo ao brinde</dd>
+          <dt>21h</dt><dd>Portas abertas. Sua mesa já está te esperando.</dd>
+          <dt>Na noite</dt><dd>Rodadas de pizza e mesa de sushi.</dd>
+          <dt>0h</dt><dd>Contagem, brinde e fogos. Bem-vindo, 2027!</dd>
+          <dt>2h</dt><dd>Fim da festa.</dd>
+        </dl>
+      </div>
+
+      <div class="card inteiro">
+        <span class="tag">5 · Fotos e vídeos</span>
+        <dl class="copy">
+          <dt>Título</dt><dd class="tit">Foi assim a última virada</dd>
+          <dt>Apoio</dt><dd>E a próxima vai ser ainda melhor.</dd>
+          <dt>Ordem</dt><dd>Fogos, brindes, famílias à mesa, pizza chegando e o salão cheio.</dd>
+          <dt>Arquivos</dt><dd><a href="https://drive.google.com/drive/folders/1STuKEiC9GxaHz6IkLAilTcsdaWgvb8yL" target="_blank" rel="noopener">Vídeos do Réveillon passado no Drive</a></dd>
+        </dl>
+      </div>
+
+      <div class="card largo">
+        <span class="tag">6 · Dúvidas</span>
+        <dl class="copy">
+          <dt>Que horas começa e termina?</dt><dd>Das 21h às 2h.</dd>
+          <dt>Preciso reservar?</dt><dd>Sim. No dia 31, a loja abre só pra quem reservou.</dd>
+          <dt>Como funciona a reserva?</dt><dd>É por pessoa e paga antes, pela TagMe.</dd>
+          <dt>Tem bebida alcoólica?</dt><dd>Tem, vendida à parte. Água, suco e refrigerante já estão na reserva.</dd>
+          <dt>Posso ver os fogos na praia?</dt><dd>Pode. Você sai com a pulseira e volta pra sua mesa.</dd>
+          <dt>Criança paga?</dt><dd>[a confirmar]</dd>
+          <dt>Posso cancelar ou transferir?</dt><dd>[a confirmar]</dd>
+          <dt>Onde fica?</dt><dd>Øliver's Araruama, [endereço e mapa].</dd>
+        </dl>
+      </div>
+
+      <div class="card">
+        <span class="tag">7 · Chamada final</span>
+        <dl class="copy">
+          <dt>Título</dt><dd class="tit">Comece 2027 com quem você ama</dd>
+          <dt>Apoio</dt><dd>São 116 lugares pra viver essa noite com a gente. Garanta o seu.</dd>
+          <dt>Botão</dt><dd><b>Reservar meu lugar</b></dd>
+        </dl>
+      </div>
+
+      <div class="card">
+        <span class="tag">8 · Botão fixo no celular</span>
+        <dl class="copy">
+          <dt>Texto</dt><dd><b>Reservar meu lugar</b></dd>
+          <dt>Destino</dt><dd>[link da TagMe]</dd>
+          <dt>Uso</dt><dd>Sempre visível durante a rolagem.</dd>
+        </dl>
+      </div>
+
+      <div class="card inteiro">
+        <span class="tag">Ao compartilhar o link</span>
+        <dl class="copy">
+          <dt>Título</dt><dd>Welcome 2027 by Øliver's · Réveillon em Araruama</dd>
+          <dt>Descrição</dt><dd>31/12, a partir das 21h. Reserve seu lugar na virada da Øliver's.</dd>
+        </dl>
+      </div>
+    </div>
+
     <div class="comunica mt">
       <div class="card sim">
-        <span class="tag">Como falar</span>
+        <span class="tag">Tom e identidade</span>
         <ul>
-          <li>Experiência completa pra virada</li>
-          <li>Menu especial, com os sabores mais queridos da casa</li>
-          <li>Ambiente familiar e lugares limitados</li>
+          <li>Conversa leve e próxima, com foco em família, afeto e memória</li>
+          <li>Preto e off-white, com dourado só em detalhes</li>
+          <li>Baskervville nos títulos e Sinkin Sans nos textos</li>
+          <li>Fotos e vídeos reais da Øliver's</li>
+          <li><a href="https://brand.oliverspizza.com.br" target="_blank" rel="noopener">Manual da marca</a></li>
         </ul>
       </div>
       <div class="card nao">
@@ -577,8 +673,9 @@ footer b{display:block;font:italic 400 28px Fraunces,serif;color:var(--ouro-c);m
       <div class="card">
         <span class="tag">O marketing envia</span>
         <ul>
-          <li>Textos finais</li>
-          <li>Fotos, vídeos e logo</li>
+          <li>Textos: já estão neste briefing</li>
+          <li>Vídeos do Réveillon passado: link no bloco 5</li>
+          <li>Logo e manual da marca</li>
           <li>Valores e link da TagMe</li>
         </ul>
       </div>
@@ -588,6 +685,7 @@ footer b{display:block;font:italic 400 28px Fraunces,serif;color:var(--ouro-c);m
           <li>Valor de cada categoria</li>
           <li>Link da reserva na TagMe</li>
           <li>Regras para crianças e cancelamento</li>
+          <li>Endereço para o mapa</li>
         </ul>
       </div>
     </div>
